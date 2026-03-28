@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+*.pyo
+*.log
+~$*
+
+# Local user workspaces and private files
+workspace/
+user_uploads/
+private/

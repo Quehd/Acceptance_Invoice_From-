@@ -1,0 +1,114 @@
+{
+  "title": "某高校材料验收单",
+  "year": 2026,
+  "month": 3,
+  "day": 27,
+  "organization": "某学院",
+  "project_code": "PRJ-EXAMPLE-001",
+  "items": [
+    {
+      "name": "磁棒",
+      "unit": "个",
+      "quantity": 10,
+      "unit_price": 0.89,
+      "amount": 8.9,
+      "supplier": "示例供应商A"
+    },
+    {
+      "name": "漆包线（0.05/0.1/0.5mm）",
+      "unit": "卷",
+      "quantity": 3,
+      "unit_price": 39.0,
+      "amount": 117.0,
+      "supplier": "示例供应商B"
+    },
+    {
+      "name": "四氧化三铁",
+      "unit": "公斤",
+      "quantity": 0.1,
+      "unit_price": 315.0,
+      "amount": 31.5,
+      "supplier": "示例供应商C"
+    },
+    {
+      "name": "45号钢平键键条双圆键",
+      "unit": "件",
+      "quantity": 1,
+      "unit_price": 36.0,
+      "amount": 36.0,
+      "supplier": "示例供应商D"
+    },
+    {
+      "name": "钕铁硼强磁铁贴片",
+      "unit": "件",
+      "quantity": 1,
+      "unit_price": 4.51,
+      "amount": 4.51,
+      "supplier": "示例供应商E"
+    },
+    {
+      "name": "带贴心线圈",
+      "unit": "个",
+      "quantity": 10,
+      "unit_price": 5.5,
+      "amount": 55.0,
+      "supplier": "示例供应商F"
+    },
+    {
+      "name": "老虎钳套装",
+      "unit": "套",
+      "quantity": 1,
+      "unit_price": 26.0,
+      "amount": 26.0,
+      "supplier": "示例供应商G"
+    },
+    {
+      "name": "喇叭配件",
+      "unit": "件",
+      "quantity": 4,
+      "unit_price": 7.875,
+      "amount": 31.5,
+      "supplier": "示例供应商H"
+    },
+    {
+      "name": "USB扩展器",
+      "unit": "件",
+      "quantity": 1,
+      "unit_price": 49.0,
+      "amount": 49.0,
+      "supplier": "示例供应商I"
+    },
+    {
+      "name": "螺丝（5*100、5*90）",
+      "unit": "个",
+      "quantity": 60,
+      "unit_price": 0.669,
+      "amount": 40.14,
+      "supplier": "示例供应商J"
+    },
+    {
+      "name": "电子线材及端子线",
+      "unit": "件",
+      "quantity": 2,
+      "unit_price": 10.35,
+      "amount": 20.7,
+      "supplier": "示例供应商K"
+    },
+    {
+      "name": "USB转串口板(CH343)",
+      "unit": "台",
+      "quantity": 2,
+      "unit_price": 18.5,
+      "amount": 37.0,
+      "supplier": "示例供应商L"
+    },
+    {
+      "name": "连接线",
+      "unit": "条",
+      "quantity": 10,
+      "unit_price": 0.53,
+      "amount": 5.3,
+      "supplier": "示例供应商M"
+    }
+  ]
+}

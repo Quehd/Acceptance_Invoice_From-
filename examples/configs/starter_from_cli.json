@@ -1,0 +1,63 @@
+{
+  "sheet_name": "Sheet1",
+  "fields": [
+    {
+      "cell": "A1",
+      "payload_key": "title"
+    },
+    {
+      "cell": "C2",
+      "payload_key": "year"
+    },
+    {
+      "cell": "D2",
+      "payload_key": "month_text"
+    },
+    {
+      "cell": "E2",
+      "payload_key": "day_text"
+    },
+    {
+      "cell": "A3",
+      "payload_key": "organization",
+      "prefix": "单位名称："
+    },
+    {
+      "cell": "E3",
+      "value": "项目代码："
+    },
+    {
+      "cell": "F3",
+      "payload_key": "project_code"
+    }
+  ],
+  "detail_table": {
+    "start_row": 5,
+    "columns": {
+      "name": "A",
+      "unit": "B",
+      "quantity": "C",
+      "unit_price": "D",
+      "amount": "E",
+      "supplier": "F"
+    },
+    "number_formats": {
+      "quantity": "0.###",
+      "unit_price": "0.###",
+      "amount": "0.00"
+    },
+    "shrink_to_fit": true,
+    "clear_existing_rows": true
+  },
+  "total": {
+    "locate": {
+      "column": "A",
+      "text": "合    计",
+      "start_row": 15,
+      "end_row": 80
+    },
+    "label_column": "A",
+    "amount_column": "E",
+    "label_text": "合    计"
+  }
+}

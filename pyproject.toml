@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acceptance-invoice-form"
+version = "0.1.0"
+description = "Generate acceptance invoice forms from customizable Excel templates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Acceptance Invoice Form Contributors" }
+]
+keywords = ["excel", "invoice", "acceptance-form", "automation", "template"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Office/Business :: Financial"
+]
+dependencies = [
+  "pywin32>=306"
+]
+
+[project.urls]
+Homepage = "https://github.com/<your-user>/Acceptance_Invoice_Form"
+Repository = "https://github.com/<your-user>/Acceptance_Invoice_Form"
+Issues = "https://github.com/<your-user>/Acceptance_Invoice_Form/issues"
+
+[project.scripts]
+acceptance-invoice-form = "acceptance_invoice_form.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
